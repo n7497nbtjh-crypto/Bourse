@@ -149,9 +149,9 @@
   <url><loc>https://enklair.com/etf/amundi-core-eur-high-yield-bond-acc</loc></url>
   <url><loc>https://enklair.com/etf/amundi-core-euro-government-bond-acc</loc></url>
   <url><loc>https://enklair.com/etf/amundi-core-euro-stoxx-50-acc</loc></url>
-  <url><loc>https://enklair.com/etf/amundi-core-euro-stoxx-50-acc-7400</loc></url>
   <url><loc>https://enklair.com/etf/amundi-core-euro-stoxx-50-dist</loc></url>
   <url><loc>https://enklair.com/etf/amundi-core-ftse-100-swap-acc</loc></url>
+  <url><loc>https://enklair.com/etf/amundi-core-ftse-100-swap-dist</loc></url>
   <url><loc>https://enklair.com/etf/amundi-core-global-aggregate-bond-acc</loc></url>
   <url><loc>https://enklair.com/etf/amundi-core-global-government-bond-acc</loc></url>
   <url><loc>https://enklair.com/etf/amundi-core-global-government-bond-eur-hedged-acc</loc></url>
@@ -287,18 +287,15 @@
   <url><loc>https://enklair.com/etf/amundi-msci-china-tech</loc></url>
   <url><loc>https://enklair.com/etf/amundi-msci-digital-economy-acc</loc></url>
   <url><loc>https://enklair.com/etf/amundi-msci-eastern-europe-ex-russia-acc</loc></url>
-  <url><loc>https://enklair.com/etf/amundi-msci-em-asia-acc</loc></url>
   <url><loc>https://enklair.com/etf/amundi-msci-em-asia-esg-broad-transition-acc</loc></url>
   <url><loc>https://enklair.com/etf/amundi-msci-em-asia-sri-climate-paris-aligned-dist</loc></url>
   <url><loc>https://enklair.com/etf/amundi-msci-em-latin-america-acc</loc></url>
-  <url><loc>https://enklair.com/etf/amundi-msci-em-latin-america-acc-5297</loc></url>
   <url><loc>https://enklair.com/etf/amundi-msci-emerging-ex-china-esg-selection-acc</loc></url>
   <url><loc>https://enklair.com/etf/amundi-msci-emerging-ex-china-swap-acc</loc></url>
   <url><loc>https://enklair.com/etf/amundi-msci-emerging-markets-esg-broad-transition-acc</loc></url>
   <url><loc>https://enklair.com/etf/amundi-msci-emerging-markets-esg-selection-acc</loc></url>
   <url><loc>https://enklair.com/etf/amundi-msci-emerging-markets-sri-climate-paris-aligned-acc</loc></url>
   <url><loc>https://enklair.com/etf/amundi-msci-emerging-markets-sri-climate-paris-aligned-dist</loc></url>
-  <url><loc>https://enklair.com/etf/amundi-msci-emerging-markets-swap-acc</loc></url>
   <url><loc>https://enklair.com/etf/amundi-msci-emerging-markets-swap-ii-acc</loc></url>
   <url><loc>https://enklair.com/etf/amundi-msci-emu-climate-paris-aligned-acc</loc></url>
   <url><loc>https://enklair.com/etf/amundi-msci-emu-esg-broad-transition-acc</loc></url>
@@ -332,7 +329,6 @@
   <url><loc>https://enklair.com/etf/amundi-msci-greece-dist</loc></url>
   <url><loc>https://enklair.com/etf/amundi-msci-india-swap-acc</loc></url>
   <url><loc>https://enklair.com/etf/amundi-msci-india-swap-ii-acc</loc></url>
-  <url><loc>https://enklair.com/etf/amundi-msci-india-swap-ii-acc-3169</loc></url>
   <url><loc>https://enklair.com/etf/amundi-msci-indonesia-acc</loc></url>
   <url><loc>https://enklair.com/etf/amundi-msci-japan-esg-broad-transition-acc</loc></url>
   <url><loc>https://enklair.com/etf/amundi-msci-japan-esg-broad-transition-dist</loc></url>
@@ -352,7 +348,6 @@
   <url><loc>https://enklair.com/etf/amundi-msci-switzerland-acc</loc></url>
   <url><loc>https://enklair.com/etf/amundi-msci-switzerland-acc-4993</loc></url>
   <url><loc>https://enklair.com/etf/amundi-msci-turkey-acc</loc></url>
-  <url><loc>https://enklair.com/etf/amundi-msci-uk-imi-sri-climate-paris-aligned-acc</loc></url>
   <url><loc>https://enklair.com/etf/amundi-msci-usa-daily-2x-leveraged-acc</loc></url>
   <url><loc>https://enklair.com/etf/amundi-msci-usa-esg-broad-transition-acc</loc></url>
   <url><loc>https://enklair.com/etf/amundi-msci-usa-esg-broad-transition-dist</loc></url>
@@ -384,7 +379,6 @@
   <url><loc>https://enklair.com/etf/amundi-msci-world-small-cap-esg-broad-transition-acc</loc></url>
   <url><loc>https://enklair.com/etf/amundi-msci-world-sri-climate-paris-aligned-acc</loc></url>
   <url><loc>https://enklair.com/etf/amundi-msci-world-sri-climate-paris-aligned-dist</loc></url>
-  <url><loc>https://enklair.com/etf/amundi-msci-world-swap-acc</loc></url>
   <url><loc>https://enklair.com/etf/amundi-msci-world-swap-dist</loc></url>
   <url><loc>https://enklair.com/etf/amundi-msci-world-swap-ii-acc</loc></url>
   <url><loc>https://enklair.com/etf/amundi-msci-world-swap-ii-dist</loc></url>
@@ -393,7 +387,6 @@
   <url><loc>https://enklair.com/etf/amundi-nasdaq-100-daily-1x-inverse-acc</loc></url>
   <url><loc>https://enklair.com/etf/amundi-nasdaq-100-daily-2x-leveraged-acc</loc></url>
   <url><loc>https://enklair.com/etf/amundi-nasdaq-100-swap-acc</loc></url>
-  <url><loc>https://enklair.com/etf/amundi-nasdaq-100-swap-acc-8326</loc></url>
   <url><loc>https://enklair.com/etf/amundi-nasdaq-100-swap-eur-hedged-acc</loc></url>
   <url><loc>https://enklair.com/etf/amundi-pan-africa-acc</loc></url>
   <url><loc>https://enklair.com/etf/amundi-pea-amerique-latine-msci-emerging-latin-america-selection-acc</loc></url>
@@ -432,7 +425,6 @@
   <url><loc>https://enklair.com/etf/amundi-prime-japan-acc</loc></url>
   <url><loc>https://enklair.com/etf/amundi-prime-japan-dist</loc></url>
   <url><loc>https://enklair.com/etf/amundi-russell-1000-growth-acc</loc></url>
-  <url><loc>https://enklair.com/etf/amundi-russell-2000-acc</loc></url>
   <url><loc>https://enklair.com/etf/amundi-russell-2000-acc-8672</loc></url>
   <url><loc>https://enklair.com/etf/amundi-s-and-p-400-us-mid-cap-acc</loc></url>
   <url><loc>https://enklair.com/etf/amundi-s-and-p-500-buyback-acc</loc></url>
@@ -497,6 +489,7 @@
   <url><loc>https://enklair.com/etf/amundi-us-tips-dist</loc></url>
   <url><loc>https://enklair.com/etf/amundi-us-treasury-bond-1-3y-acc</loc></url>
   <url><loc>https://enklair.com/etf/amundi-us-treasury-bond-1-3y-dist</loc></url>
+  <url><loc>https://enklair.com/etf/amundi-us-treasury-bond-1-3y-hkd-hedged-acc</loc></url>
   <url><loc>https://enklair.com/etf/amundi-us-treasury-bond-3-7y-acc</loc></url>
   <url><loc>https://enklair.com/etf/amundi-us-treasury-bond-3-7y-dist</loc></url>
   <url><loc>https://enklair.com/etf/amundi-us-treasury-bond-7-10y-acc</loc></url>
@@ -505,7 +498,6 @@
   <url><loc>https://enklair.com/etf/amundi-usd-corporate-bond-esg-acc</loc></url>
   <url><loc>https://enklair.com/etf/amundi-usd-corporate-bond-esg-hedged-dist</loc></url>
   <url><loc>https://enklair.com/etf/amundi-usd-emerging-markets-government-bond-acc</loc></url>
-  <url><loc>https://enklair.com/etf/amundi-usd-emerging-markets-government-bond-dist</loc></url>
   <url><loc>https://enklair.com/etf/amundi-usd-fed-funds-rate-acc</loc></url>
   <url><loc>https://enklair.com/etf/amundi-usd-floating-rate-corporate-bond-esg-acc</loc></url>
   <url><loc>https://enklair.com/etf/amundi-usd-high-yield-corporate-bond-esg-dist</loc></url>
@@ -565,7 +557,6 @@
   <url><loc>https://enklair.com/etf/invesco-eur-at1-coco-bond-acc</loc></url>
   <url><loc>https://enklair.com/etf/invesco-eur-at1-coco-bond-dist</loc></url>
   <url><loc>https://enklair.com/etf/invesco-eur-corporate-bond-esg-short-duration-multi-factor-acc</loc></url>
-  <url><loc>https://enklair.com/etf/invesco-eur-corporate-bond-esg-short-duration-multi-factor-dist</loc></url>
   <url><loc>https://enklair.com/etf/invesco-eur-ig-corporate-bond-active-acc</loc></url>
   <url><loc>https://enklair.com/etf/invesco-eur-ig-corporate-bond-active-dist</loc></url>
   <url><loc>https://enklair.com/etf/invesco-eur-ig-corporate-bond-esg-climate-transition-dist</loc></url>
@@ -604,7 +595,6 @@
   <url><loc>https://enklair.com/etf/invesco-mdax-acc</loc></url>
   <url><loc>https://enklair.com/etf/invesco-morningstar-us-energy-infrastructure-mlp-acc</loc></url>
   <url><loc>https://enklair.com/etf/invesco-morningstar-us-energy-infrastructure-mlp-dist</loc></url>
-  <url><loc>https://enklair.com/etf/invesco-msci-china-all-shares-stock-connect-acc</loc></url>
   <url><loc>https://enklair.com/etf/invesco-msci-china-technology-all-shares-stock-connect-acc</loc></url>
   <url><loc>https://enklair.com/etf/invesco-msci-emerging-markets-acc</loc></url>
   <url><loc>https://enklair.com/etf/invesco-msci-emerging-markets-esg-climate-paris-aligned-acc</loc></url>
@@ -619,11 +609,11 @@
   <url><loc>https://enklair.com/etf/invesco-msci-pacific-ex-japan-universal-screened-acc</loc></url>
   <url><loc>https://enklair.com/etf/invesco-msci-usa-acc</loc></url>
   <url><loc>https://enklair.com/etf/invesco-msci-usa-dist</loc></url>
+  <url><loc>https://enklair.com/etf/invesco-msci-usa-esg-climate-paris-aligned-acc</loc></url>
   <url><loc>https://enklair.com/etf/invesco-msci-usa-eur-hdg-acc</loc></url>
   <url><loc>https://enklair.com/etf/invesco-msci-usa-universal-screened-acc</loc></url>
   <url><loc>https://enklair.com/etf/invesco-msci-world-acc</loc></url>
   <url><loc>https://enklair.com/etf/invesco-msci-world-dist</loc></url>
-  <url><loc>https://enklair.com/etf/invesco-msci-world-equal-weight-acc</loc></url>
   <url><loc>https://enklair.com/etf/invesco-msci-world-universal-screened-acc</loc></url>
   <url><loc>https://enklair.com/etf/invesco-nasdaq-100-equal-weight-acc</loc></url>
   <url><loc>https://enklair.com/etf/invesco-nasdaq-100-esg-acc</loc></url>
@@ -646,6 +636,7 @@
   <url><loc>https://enklair.com/etf/invesco-s-and-p-500-equal-weight-swap-acc</loc></url>
   <url><loc>https://enklair.com/etf/invesco-s-and-p-500-eur-hdg-acc</loc></url>
   <url><loc>https://enklair.com/etf/invesco-s-and-p-500-high-dividend-low-volatility-dist</loc></url>
+  <url><loc>https://enklair.com/etf/invesco-s-and-p-500-qvm-dist</loc></url>
   <url><loc>https://enklair.com/etf/invesco-s-and-p-500-scored-and-screened-acc</loc></url>
   <url><loc>https://enklair.com/etf/invesco-s-and-p-500-scored-and-screened-eur-hdg-acc</loc></url>
   <url><loc>https://enklair.com/etf/invesco-s-and-p-smallcap-600-acc</loc></url>
@@ -733,6 +724,7 @@
   <url><loc>https://enklair.com/etf/ishares-corp-bond-large-cap-dist</loc></url>
   <url><loc>https://enklair.com/etf/ishares-covered-bond-dist</loc></url>
   <url><loc>https://enklair.com/etf/ishares-development-bank-bonds-acc</loc></url>
+  <url><loc>https://enklair.com/etf/ishares-digital-entertainment-and-education-acc</loc></url>
   <url><loc>https://enklair.com/etf/ishares-digital-security</loc></url>
   <url><loc>https://enklair.com/etf/ishares-digitalisation-acc</loc></url>
   <url><loc>https://enklair.com/etf/ishares-divdax-de</loc></url>
@@ -866,7 +858,6 @@
   <url><loc>https://enklair.com/etf/ishares-ibonds-dec-2035-term-corp-acc-fn19</loc></url>
   <url><loc>https://enklair.com/etf/ishares-ibonds-dec-2035-term-corp-dist</loc></url>
   <url><loc>https://enklair.com/etf/ishares-ibonds-dec-2035-term-corp-dist-0r44</loc></url>
-  <url><loc>https://enklair.com/etf/ishares-inclusion-and-diversity</loc></url>
   <url><loc>https://enklair.com/etf/ishares-intermediate-credit-bond-acc</loc></url>
   <url><loc>https://enklair.com/etf/ishares-intermediate-credit-bond-dist</loc></url>
   <url><loc>https://enklair.com/etf/ishares-italy-govt-bond-dist</loc></url>
@@ -1204,6 +1195,7 @@
   <url><loc>https://enklair.com/etf/spdr-s-and-p-u-s-financials-select-sector-acc</loc></url>
   <url><loc>https://enklair.com/etf/spdr-s-and-p-u-s-health-care-select-sector-acc</loc></url>
   <url><loc>https://enklair.com/etf/spdr-s-and-p-u-s-industrials-select-sector-acc</loc></url>
+  <url><loc>https://enklair.com/etf/spdr-s-and-p-u-s-materials-select-sector-acc</loc></url>
   <url><loc>https://enklair.com/etf/spdr-s-and-p-u-s-technology-select-sector-acc</loc></url>
   <url><loc>https://enklair.com/etf/spdr-s-and-p-u-s-utilities-select-sector-acc</loc></url>
   <url><loc>https://enklair.com/etf/spdr-s-and-p-uk-dividend-aristocrats-dist</loc></url>
